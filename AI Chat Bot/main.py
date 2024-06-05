@@ -5,6 +5,8 @@ import threading
 import time
 import sys
 
+import utils.transport
+import utils.session
 url = "https://simple-chatgpt-api.p.rapidapi.com/ask"
 
 
